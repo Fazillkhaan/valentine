@@ -1,0 +1,60 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400..800&family=Jost:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style1.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1 style="text-align: center;">Choose a place</h1>
+
+    <div class="options-container">
+
+        <div class="option-card">
+            <img src="candle night.jpg" class="date-photo" onclick="showDinnerMessage()">
+            <p class="description">A romantic dinner by candlelight</p>
+        </div>
+
+        <div class="option-card">
+            <img src="movie.jpg" class="date-photo" onclick="showMovieMessage()">
+            <p class="description">A cozy movie night</p>
+        </div>
+
+    </div>
+
+    <div id="dinnerBox" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeMessages()">&times;</span>
+            <div class="glass-box">
+                <h2>Offo candle light dinner🤭</h2>
+                <p>i know we can't meet but me shyad thoda optimistic hora hun par ham video call karke esa dinner type
+                    setup kar sakte hai i don't know mujhe ye sab likhne me bhi sharam aari hai me aur kuch nahi bol raha is par ab i love
+                    you nabiha 
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div id="movieBox" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeMessages()">&times;</span>
+            <div class="glass-box">
+            <h2>Movie Night! 🍿</h2>
+            <p>kash tumhare saath cozy hokar movie dekhsakta😔 but koi nahi ham discord ya teleparty or pata nahi bohot
+                saare options hai wo sab try kar saktey hai me hamesha enjoy hi karta hun tumahre saath kuch bhi dekhna
+                💕</p>
+                </div>
+        </div>
+    </div>
+    <button id="dateBtn">Press here for gift</button>
+    <script src="style1.js"></script>
+</body>
+
+</html>
